@@ -1,0 +1,451 @@
+ID_Cliente,data_iscrizione,zona,categoria,servizio_preferito,numero_richieste,giorni_ultimo_utilizzo,spesa_totale,media_spesa,gruppo
+CL0001,2026-07-23,Periferia Sud,Business,Orario Concordato,58,13,2117.13,36.5,assiduo
+CL0002,2026-07-07,Zona Aereoportuale,Turistico,Orario Concordato,11,29,479.92,43.63,occasionale
+CL0003,2026-06-15,Periferia Nord,Eventi e Cerimonie,Standard,40,8,982.75,24.57,assiduo
+CL0004,2026-08-18,Periferia Sud,Navetta aeroportuale,Orario Concordato,37,3,1381.03,37.33,assiduo
+CL0005,2026-07-09,Periferia Sud,Navetta aeroportuale,Standard,54,11,2051.95,38.0,assiduo
+CL0006,2026-07-02,Fuori Provincia,Business,Urgente,7,21,437.57,62.51,occasionale
+CL0007,2026-07-25,Periferia Nord,Business,Orario Concordato,14,23,480.49,34.32,occasionale
+CL0008,2026-07-06,Centro,Business,Standard,48,11,1042.99,21.73,assiduo
+CL0009,2026-08-26,Periferia Nord,Business,Standard,31,10,895.21,28.88,assiduo
+CL0010,2026-07-20,Centro,Turistico,Standard,2,80,42.26,21.13,nuovo_cliente
+CL0011,2026-09-09,Zona Aereoportuale,Navetta aeroportuale,Urgente,40,4,2116.07,52.9,assiduo
+CL0012,2026-07-31,Periferia Nord,Navetta aeroportuale,Urgente,7,29,271.78,38.83,occasionale
+CL0013,2026-07-03,Fuori Provincia,Navetta aeroportuale,Standard,13,26,676.48,52.04,occasionale
+CL0014,2026-07-21,Isole,Business,Orario Concordato,1,91,69.02,69.02,cliente_inattivo
+CL0015,2026-08-01,Fuori Provincia,Business,Standard,53,3,3131.79,59.09,assiduo
+CL0016,2026-10-05,Zona Aereoportuale,Navetta aeroportuale,Urgente,52,1,3043.76,58.53,assiduo
+CL0017,2026-08-31,Periferia Nord,Navetta aeroportuale,Standard,51,14,1524.7,29.9,assiduo
+CL0018,2026-06-19,Centro,Eventi e Cerimonie,Urgente,1,107,35.41,35.41,cliente_inattivo
+CL0019,2026-06-12,Periferia Sud,Turistico,Orario Concordato,1,95,35.02,35.02,cliente_inattivo
+CL0020,2026-07-22,Periferia Sud,Business,Standard,53,8,1795.35,33.87,assiduo
+CL0021,2026-09-28,Periferia Nord,Navetta aeroportuale,Orario Concordato,3,74,95.14,31.71,nuovo_cliente
+CL0022,2026-08-19,Periferia Nord,Navetta aeroportuale,Urgente,9,26,355.21,39.47,occasionale
+CL0023,2026-08-22,Periferia Sud,Turistico,Standard,14,23,443.67,31.69,occasionale
+CL0024,2026-07-20,Fuori Provincia,Turistico,Orario Concordato,6,23,365.56,60.93,occasionale
+CL0025,2026-08-06,Periferia Nord,Business,Standard,2,66,53.06,26.53,nuovo_cliente
+CL0026,2026-07-28,Periferia Sud,Eventi e Cerimonie,Urgente,8,18,313.37,39.17,occasionale
+CL0027,2026-09-03,Centro,Business,Standard,45,12,1011.35,22.47,assiduo
+CL0028,2026-07-01,Periferia Sud,Eventi e Cerimonie,Orario Concordato,1,113,40.3,40.3,cliente_inattivo
+CL0029,2026-08-29,Centro,Business,Orario Concordato,55,3,1383.64,25.16,assiduo
+CL0030,2026-08-30,Centro,Business,Standard,56,4,1086.27,19.4,assiduo
+CL0031,2026-06-18,Periferia Sud,Navetta aeroportuale,Urgente,12,17,484.71,40.39,occasionale
+CL0032,2026-07-23,Zona Aereoportuale,Business,Standard,58,12,2622.45,45.21,assiduo
+CL0033,2026-09-19,Periferia Nord,Turistico,Urgente,14,25,564.17,40.3,occasionale
+CL0034,2026-07-03,Fuori Provincia,Navetta aeroportuale,Urgente,14,22,,,occasionale
+CL0035,2026-09-30,Periferia Nord,Turistico,Standard,54,9,1427.98,26.44,assiduo
+CL0036,2026-09-06,Fuori Provincia,Turistico,Standard,6,28,348.15,58.02,occasionale
+CL0037,2026-08-31,Zona Aereoportuale,Turistico,Urgente,51,7,2572.54,50.44,assiduo
+CL0038,2026-09-19,Periferia Nord,Business,Standard,2,58,57.63,28.82,nuovo_cliente
+CL0039,2026-06-26,Centro,Turistico,Orario Concordato,9,18,226.32,25.15,occasionale
+CL0040,2026-08-25,Fuori Provincia,Eventi e Cerimonie,Orario Concordato,2,79,126.49,63.24,nuovo_cliente
+CL0041,2026-08-21,Zona Aereoportuale,Turistico,Urgente,38,13,1913.39,50.35,assiduo
+CL0042,2026-07-30,Centro,Navetta aeroportuale,Standard,10,17,227.56,22.76,occasionale
+CL0043,2026-09-08,Zona Aereoportuale,Business,Urgente,55,14,3273.88,59.53,assiduo
+CL0044,2026-09-11,Centro,Navetta aeroportuale,Standard,14,20,291.67,20.83,occasionale
+CL0045,2026-09-05,Centro,Business,Urgente,3,41,86.99,29.0,nuovo_cliente
+CL0046,2026-08-11,Periferia Nord,Business,Standard,53,8,1301.02,24.55,assiduo
+CL0047,2026-06-21,Fuori Provincia,Navetta aeroportuale,Orario Concordato,6,16,383.8,63.97,occasionale
+CL0048,2026-07-07,Centro,Eventi e Cerimonie,Urgente,43,2,1227.72,28.55,assiduo
+CL0049,2026-09-03,Periferia Nord,Turistico,Orario Concordato,56,12,1674.48,29.9,assiduo
+CL0050,2026-07-24,Centro,Navetta aeroportuale,Orario Concordato,54,12,1626.04,30.11,assiduo
+CL0051,2026-07-31,Periferia Nord,Eventi e Cerimonie,Orario Concordato,2,53,53.89,26.94,nuovo_cliente
+CL0052,2026-08-06,Zona Aereoportuale,Navetta aeroportuale,Urgente,1,113,49.8,49.8,cliente_inattivo
+CL0053,2026-06-12,Centro,Turistico,Orario Concordato,46,4,1352.84,29.41,assiduo
+CL0054,2026-06-20,Centro,Navetta aeroportuale,Urgente,57,1,2070.88,36.33,assiduo
+CL0055,2026-09-14,Centro,Navetta aeroportuale,Orario Concordato,51,1,1474.03,28.9,assiduo
+CL0056,2026-06-10,Centro,Business,Orario Concordato,33,8,832.29,25.22,assiduo
+CL0057,2026-06-23,Fuori Provincia,Turistico,Standard,11,29,586.39,53.31,occasionale
+CL0058,2026-06-19,Periferia Nord,Business,Urgente,7,24,277.29,39.61,occasionale
+CL0059,2026-06-13,Centro,Business,Standard,1,115,19.64,19.64,cliente_inattivo
+CL0060,2026-08-17,Fuori Provincia,Turistico,Orario Concordato,9,22,604.94,67.22,occasionale
+CL0061,2026-06-29,Zona Aereoportuale,Turistico,Orario Concordato,2,78,101.4,50.7,nuovo_cliente
+CL0062,2026-09-02,Periferia Nord,Turistico,Urgente,1,97,36.41,36.41,cliente_inattivo
+CL0063,2026-06-10,Periferia Sud,Business,Standard,14,21,503.02,35.93,occasionale
+CL0064,2026-08-02,Periferia Nord,Turistico,Urgente,1,99,40.08,40.08,cliente_inattivo
+CL0065,2026-08-11,Fuori Provincia,Business,Orario Concordato,11,23,666.79,60.62,occasionale
+CL0066,2026-09-21,Periferia Nord,Business,Orario Concordato,14,28,431.16,30.8,occasionale
+CL0067,2026-09-13,Periferia Sud,Business,Urgente,11,19,509.26,46.3,occasionale
+CL0068,2026-09-10,Periferia Nord,Turistico,Orario Concordato,2,78,53.82,26.91,nuovo_cliente
+CL0069,2026-06-25,Centro,Business,Standard,3,33,59.63,19.88,nuovo_cliente
+CL0070,2026-07-03,Fuori Provincia,Turistico,Urgente,44,1,3163.88,71.91,assiduo
+CL0071,2026-08-25,Isole,Business,Urgente,1,103,71.93,71.93,cliente_inattivo
+CL0072,2026-09-21,Zona Aereoportuale,Eventi e Cerimonie,Urgente,7,21,438.78,62.68,occasionale
+CL0073,2026-09-22,Zona Aereoportuale,Turistico,Urgente,38,8,2287.17,60.19,assiduo
+CL0074,2026-09-24,Periferia Nord,Business,Standard,3,31,79.71,26.57,nuovo_cliente
+CL0075,2026-07-21,Periferia Nord,Navetta aeroportuale,Urgente,30,8,1026.76,34.23,assiduo
+CL0076,2026-08-23,Centro,Business,Urgente,11,16,376.0,34.18,occasionale
+CL0077,2026-06-18,Fuori Provincia,Turistico,Standard,50,3,2629.32,52.59,assiduo
+CL0078,2026-07-03,Centro,Business,Orario Concordato,8,22,240.23,30.03,occasionale
+CL0079,2026-07-06,Periferia Nord,Business,Standard,1,107,22.33,22.33,cliente_inattivo
+CL0080,2026-07-29,Centro,Business,Orario Concordato,14,29,351.28,25.09,occasionale
+CL0081,2026-09-11,Isole,Turistico,Urgente,12,26,886.35,73.86,occasionale
+CL0082,2026-09-20,Periferia Nord,Business,Standard,12,19,267.7,22.31,occasionale
+CL0083,2026-08-01,Periferia Sud,Navetta aeroportuale,Urgente,36,10,1354.85,37.63,assiduo
+CL0084,2026-09-24,Periferia Sud,Business,Urgente,36,5,1618.8,44.97,assiduo
+CL0085,2026-09-26,Periferia Nord,Business,Urgente,7,19,259.15,37.02,occasionale
+CL0086,2026-10-05,Zona Aereoportuale,Navetta aeroportuale,Orario Concordato,38,10,2042.99,53.76,assiduo
+CL0087,2026-07-05,Centro,Navetta aeroportuale,Standard,2,40,50.07,25.04,nuovo_cliente
+CL0088,2026-06-21,Periferia Sud,Turistico,Orario Concordato,12,19,400.52,33.38,occasionale
+CL0089,2026-06-24,Zona Aereoportuale,Eventi e Cerimonie,Orario Concordato,1,105,,,cliente_inattivo
+CL0090,2026-08-31,Periferia Nord,Turistico,Orario Concordato,34,10,1146.53,33.72,assiduo
+CL0091,2026-08-25,Fuori Provincia,Turistico,Urgente,58,14,3453.99,59.55,assiduo
+CL0092,2026-09-12,Fuori Provincia,Business,Urgente,1,92,62.12,62.12,cliente_inattivo
+CL0093,2026-08-22,Periferia Nord,Turistico,Standard,2,34,44.92,22.46,nuovo_cliente
+CL0094,2026-06-23,Centro,Navetta aeroportuale,Standard,1,98,23.05,23.05,cliente_inattivo
+CL0095,2026-09-21,Periferia Sud,Turistico,Orario Concordato,3,48,132.74,44.25,nuovo_cliente
+CL0096,2026-08-20,Fuori Provincia,Business,Orario Concordato,31,4,1823.51,58.82,assiduo
+CL0097,2026-09-27,Centro,Turistico,Orario Concordato,58,11,1645.62,28.37,assiduo
+CL0098,2026-08-26,Isole,Business,Urgente,44,2,3047.22,69.26,assiduo
+CL0099,2026-10-04,Centro,Navetta aeroportuale,Orario Concordato,2,33,50.34,25.17,nuovo_cliente
+CL0100,2026-09-26,Periferia Sud,Eventi e Cerimonie,Orario Concordato,8,18,338.76,42.34,occasionale
+CL0101,2026-08-04,Periferia Sud,Eventi e Cerimonie,Urgente,47,11,1867.82,39.74,assiduo
+CL0102,2026-09-01,Centro,Navetta aeroportuale,Urgente,2,33,68.7,34.35,nuovo_cliente
+CL0103,2026-08-12,Centro,Turistico,Standard,11,22,235.47,21.41,occasionale
+CL0104,2026-07-08,Zona Aereoportuale,Business,Standard,1,110,45.64,45.64,cliente_inattivo
+CL0105,2026-07-12,Centro,Turistico,Orario Concordato,57,5,1317.49,23.11,assiduo
+CL0106,2026-06-24,Centro,Turistico,Urgente,46,14,1460.06,31.74,assiduo
+CL0107,2026-10-02,Centro,Navetta aeroportuale,Orario Concordato,1,103,25.64,25.64,cliente_inattivo
+CL0108,2026-09-12,Fuori Provincia,Business,Orario Concordato,14,18,814.47,58.18,occasionale
+CL0109,2026-07-01,Periferia Nord,Business,Standard,53,13,1403.73,26.49,assiduo
+CL0110,2026-07-06,Periferia Nord,Business,Orario Concordato,11,23,367.16,33.38,occasionale
+CL0111,2026-08-21,Periferia Sud,Business,Standard,31,9,1186.31,38.27,assiduo
+CL0112,2026-09-13,Zona Aereoportuale,Business,Orario Concordato,2,60,106.54,53.27,nuovo_cliente
+CL0113,2026-07-07,Fuori Provincia,Turistico,Standard,6,20,367.09,61.18,occasionale
+CL0114,2026-10-04,Centro,Turistico,Urgente,1,110,33.39,33.39,cliente_inattivo
+CL0115,2026-06-19,Centro,Business,Standard,44,1,845.44,19.21,assiduo
+CL0116,2026-06-16,Fuori Provincia,Eventi e Cerimonie,Standard,13,21,682.13,52.47,occasionale
+CL0117,2026-09-10,Fuori Provincia,Navetta aeroportuale,Orario Concordato,43,8,2719.97,63.26,assiduo
+CL0118,2026-08-20,Centro,Business,Standard,1,115,21.31,21.31,cliente_inattivo
+CL0119,2026-07-15,Centro,Business,Standard,13,26,281.7,21.67,occasionale
+CL0120,2026-06-09,Periferia Sud,Turistico,Orario Concordato,34,10,1164.0,34.24,assiduo
+CL0121,2026-06-15,Periferia Sud,Navetta aeroportuale,Standard,14,27,446.12,31.87,occasionale
+CL0122,2026-07-22,Zona Aereoportuale,Business,Urgente,7,22,413.61,59.09,occasionale
+CL0123,2026-08-03,Periferia Sud,Business,Urgente,45,4,1713.44,38.08,assiduo
+CL0124,2026-09-18,Periferia Nord,Turistico,Orario Concordato,1,113,28.21,28.21,cliente_inattivo
+CL0125,2026-06-29,Centro,Navetta aeroportuale,Orario Concordato,12,19,338.8,28.23,occasionale
+CL0126,2026-06-12,Centro,Turistico,Orario Concordato,10,28,253.77,25.38,occasionale
+CL0127,2026-09-18,Periferia Sud,Navetta aeroportuale,Urgente,52,11,2377.87,45.73,assiduo
+CL0128,2026-09-21,Isole,Navetta aeroportuale,Standard,54,10,3954.84,73.24,assiduo
+CL0129,2026-07-11,Fuori Provincia,Turistico,Urgente,6,24,441.81,73.64,occasionale
+CL0130,2026-07-19,Fuori Provincia,Business,Standard,58,2,3725.78,64.24,assiduo
+CL0131,2026-09-15,Periferia Sud,Business,Standard,3,35,115.78,38.59,nuovo_cliente
+CL0132,2026-08-05,Zona Aereoportuale,Turistico,Orario Concordato,3,45,153.22,51.07,nuovo_cliente
+CL0133,2026-09-08,Periferia Sud,Turistico,Standard,35,10,1146.7,32.76,assiduo
+CL0134,2026-10-04,Centro,Turistico,Urgente,11,21,382.04,34.73,occasionale
+CL0135,2026-09-18,Isole,Turistico,Urgente,51,3,4161.94,81.61,assiduo
+CL0136,2026-07-15,Periferia Nord,Business,Urgente,1,94,39.7,39.7,cliente_inattivo
+CL0137,2026-06-13,Isole,Turistico,Standard,41,7,2801.24,68.32,assiduo
+CL0138,2026-06-16,Zona Aereoportuale,Navetta aeroportuale,Urgente,1,94,52.4,52.4,cliente_inattivo
+CL0139,2026-06-24,Periferia Sud,Navetta aeroportuale,Orario Concordato,42,8,1820.35,43.34,assiduo
+CL0140,2026-07-10,Zona Aereoportuale,Navetta aeroportuale,Orario Concordato,36,2,1783.0,49.53,assiduo
+CL0141,2026-09-21,Periferia Sud,Business,Orario Concordato,1,92,41.24,41.24,cliente_inattivo
+CL0142,2026-07-22,Centro,Turistico,Orario Concordato,11,21,283.83,25.8,occasionale
+CL0143,2026-10-02,Periferia Sud,Navetta aeroportuale,Urgente,57,8,2409.72,42.28,assiduo
+CL0144,2026-08-19,Periferia Sud,Business,Urgente,1,95,47.93,47.93,cliente_inattivo
+CL0145,2026-06-09,Zona Aereoportuale,Turistico,Orario Concordato,1,100,50.06,50.06,cliente_inattivo
+CL0146,2026-06-27,Fuori Provincia,Navetta aeroportuale,Orario Concordato,3,52,181.96,60.65,nuovo_cliente
+CL0147,2026-10-02,Periferia Nord,Eventi e Cerimonie,Standard,48,5,1344.3,28.01,assiduo
+CL0148,2026-06-22,Periferia Sud,Business,Urgente,13,24,652.64,50.2,occasionale
+CL0149,2026-06-24,Periferia Sud,Business,Urgente,12,25,584.13,48.68,occasionale
+CL0150,2026-09-16,Centro,Business,Urgente,33,4,1010.77,30.63,assiduo
+CL0151,2026-07-28,Fuori Provincia,Business,Orario Concordato,1,95,70.8,70.8,cliente_inattivo
+CL0152,2026-06-10,Periferia Nord,Navetta aeroportuale,Urgente,7,16,260.79,37.26,occasionale
+CL0153,2026-07-07,Centro,Business,Urgente,32,9,1171.53,36.61,assiduo
+CL0154,2026-09-08,Periferia Nord,Business,Orario Concordato,7,21,229.29,32.76,occasionale
+CL0155,2026-08-30,Fuori Provincia,Business,Standard,35,2,1874.29,53.55,assiduo
+CL0156,2026-10-03,Isole,Eventi e Cerimonie,Orario Concordato,1,91,77.75,77.75,cliente_inattivo
+CL0157,2026-06-26,Periferia Nord,Business,Urgente,6,19,222.07,37.01,occasionale
+CL0158,2026-06-12,Isole,Navetta aeroportuale,Orario Concordato,10,23,685.94,68.59,occasionale
+CL0159,2026-06-12,Fuori Provincia,Business,Orario Concordato,33,11,1859.42,56.35,assiduo
+CL0160,2026-07-17,Zona Aereoportuale,Turistico,Orario Concordato,12,18,510.89,42.57,occasionale
+CL0161,2026-06-27,Fuori Provincia,Business,Orario Concordato,13,19,844.72,64.98,occasionale
+CL0162,2026-08-07,Isole,Turistico,Urgente,7,26,505.17,72.17,occasionale
+CL0163,2026-08-04,Isole,Eventi e Cerimonie,Standard,58,5,4447.32,76.68,assiduo
+CL0164,2026-08-18,Centro,Business,Urgente,2,85,60.46,30.23,nuovo_cliente
+CL0165,2026-06-09,Centro,Navetta aeroportuale,Orario Concordato,11,22,323.46,29.41,occasionale
+CL0166,2026-07-30,Zona Aereoportuale,Navetta aeroportuale,Urgente,57,3,2702.01,47.4,assiduo
+CL0167,2026-07-26,Fuori Provincia,Turistico,Orario Concordato,41,6,2721.43,66.38,assiduo
+CL0168,2026-09-30,Fuori Provincia,Business,Standard,40,4,2560.37,64.01,assiduo
+CL0169,2026-06-23,Zona Aereoportuale,Turistico,Standard,13,18,579.08,44.54,occasionale
+CL0170,2026-09-28,Zona Aereoportuale,Business,Urgente,39,2,2124.95,54.49,assiduo
+CL0171,2026-06-15,Zona Aereoportuale,Business,Urgente,3,58,167.79,55.93,nuovo_cliente
+CL0172,2026-09-27,Periferia Sud,Turistico,Orario Concordato,57,2,2550.17,44.74,assiduo
+CL0173,2026-07-26,Periferia Nord,Business,Orario Concordato,1,114,35.42,35.42,cliente_inattivo
+CL0174,2026-07-01,Periferia Sud,Business,Standard,10,19,317.34,31.73,occasionale
+CL0175,2026-08-25,Periferia Sud,Navetta aeroportuale,Orario Concordato,2,83,87.29,43.64,nuovo_cliente
+CL0176,2026-06-30,Periferia Nord,Business,Orario Concordato,52,9,1467.61,28.22,assiduo
+CL0177,2026-09-12,Zona Aereoportuale,Navetta aeroportuale,Orario Concordato,14,21,633.44,45.25,occasionale
+CL0178,2026-07-26,Zona Aereoportuale,Business,Urgente,55,8,3458.39,62.88,assiduo
+CL0179,2026-09-05,Periferia Sud,Business,Standard,37,10,1216.58,32.88,assiduo
+CL0180,2026-10-04,Centro,Eventi e Cerimonie,Standard,43,3,1002.2,23.31,assiduo
+CL0181,2026-09-03,Centro,Business,Standard,12,29,269.7,22.48,occasionale
+CL0182,2026-08-13,Centro,Business,Standard,14,21,353.62,25.26,occasionale
+CL0183,2026-08-11,Periferia Nord,Business,Urgente,40,4,1604.78,40.12,assiduo
+CL0184,2026-07-09,Zona Aereoportuale,Business,Urgente,9,19,565.57,62.84,occasionale
+CL0185,2026-07-15,Periferia Nord,Turistico,Orario Concordato,33,10,1050.54,31.83,assiduo
+CL0186,2026-06-14,Centro,Business,Orario Concordato,14,21,338.77,24.2,occasionale
+CL0187,2026-09-17,Isole,Navetta aeroportuale,Urgente,1,94,75.48,75.48,cliente_inattivo
+CL0188,2026-09-03,Periferia Nord,Eventi e Cerimonie,Orario Concordato,7,19,232.13,33.16,occasionale
+CL0189,2026-09-01,Periferia Nord,Navetta aeroportuale,Urgente,35,14,1356.12,38.75,assiduo
+CL0190,2026-06-26,Periferia Nord,Navetta aeroportuale,Standard,10,26,226.59,22.66,occasionale
+CL0191,2026-06-14,Periferia Sud,Navetta aeroportuale,Standard,11,25,382.4,34.76,occasionale
+CL0192,2026-07-19,Zona Aereoportuale,Business,Standard,58,8,2658.04,45.83,assiduo
+CL0193,2026-07-27,Fuori Provincia,Turistico,Standard,46,1,2837.84,61.69,assiduo
+CL0194,2026-07-05,Fuori Provincia,Business,Urgente,8,18,610.48,76.31,occasionale
+CL0195,2026-06-19,Zona Aereoportuale,Business,Standard,1,91,47.18,47.18,cliente_inattivo
+CL0196,2026-07-13,Fuori Provincia,Turistico,Urgente,8,25,552.95,69.12,occasionale
+CL0197,2026-06-20,Periferia Nord,Navetta aeroportuale,Urgente,9,29,352.26,39.14,occasionale
+CL0198,2026-09-07,Periferia Nord,Navetta aeroportuale,Urgente,2,79,75.12,37.56,nuovo_cliente
+CL0199,2026-08-23,Centro,Navetta aeroportuale,Orario Concordato,47,7,1240.46,26.39,assiduo
+CL0200,2026-06-28,Periferia Sud,Eventi e Cerimonie,Urgente,11,24,445.06,40.46,occasionale
+CL0201,2026-08-14,Periferia Nord,Turistico,Standard,6,26,155.24,25.87,occasionale
+CL0202,2026-07-30,Fuori Provincia,Business,Orario Concordato,3,62,170.44,56.81,nuovo_cliente
+CL0203,2026-08-10,Centro,Business,Urgente,3,56,103.41,34.47,nuovo_cliente
+CL0204,2026-08-06,Periferia Sud,Turistico,Orario Concordato,12,16,446.11,37.18,occasionale
+CL0205,2026-08-27,Centro,Navetta aeroportuale,Urgente,35,6,1139.36,32.55,assiduo
+CL0206,2026-08-17,Centro,Business,Urgente,44,12,1478.08,33.59,assiduo
+CL0207,2026-07-13,Isole,Business,Urgente,41,10,3358.61,81.92,assiduo
+CL0208,2026-07-09,Isole,Navetta aeroportuale,Standard,8,29,496.19,62.02,occasionale
+CL0209,2026-08-12,Periferia Sud,Business,Urgente,13,28,590.01,45.39,occasionale
+CL0210,2026-09-04,Zona Aereoportuale,Turistico,Orario Concordato,1,93,51.66,51.66,cliente_inattivo
+CL0211,2026-07-25,Isole,Business,Standard,45,8,3174.83,70.55,assiduo
+CL0212,2026-08-18,Isole,Eventi e Cerimonie,Orario Concordato,59,7,4421.93,74.95,assiduo
+CL0213,2026-08-04,Periferia Sud,Turistico,Standard,2,51,71.21,35.6,nuovo_cliente
+CL0214,2026-07-12,Fuori Provincia,Navetta aeroportuale,Urgente,43,10,3125.17,72.68,assiduo
+CL0215,2026-08-15,Isole,Business,Urgente,1,102,71.03,71.03,cliente_inattivo
+CL0216,2026-08-23,Periferia Nord,Eventi e Cerimonie,Urgente,1,101,38.85,38.85,cliente_inattivo
+CL0217,2026-09-10,Isole,Business,Standard,1,94,66.44,66.44,cliente_inattivo
+CL0218,2026-08-09,Centro,Eventi e Cerimonie,Standard,11,18,212.44,19.31,occasionale
+CL0219,2026-07-13,Periferia Sud,Turistico,Standard,7,17,241.33,34.48,occasionale
+CL0220,2026-07-02,Centro,Navetta aeroportuale,Urgente,2,81,61.44,30.72,nuovo_cliente
+CL0221,2026-07-09,Periferia Sud,Turistico,Orario Concordato,52,6,2072.83,39.86,assiduo
+CL0222,2026-07-19,Periferia Nord,Business,Urgente,11,21,430.24,39.11,occasionale
+CL0223,2026-09-21,Zona Aereoportuale,Navetta aeroportuale,Urgente,41,12,2111.26,51.49,assiduo
+CL0224,2026-08-26,Centro,Business,Urgente,47,1,1422.39,30.26,assiduo
+CL0225,2026-08-24,Periferia Nord,Navetta aeroportuale,Standard,6,17,135.59,22.6,occasionale
+CL0226,2026-07-04,Centro,Business,Orario Concordato,7,16,216.89,30.98,occasionale
+CL0227,2026-06-29,Zona Aereoportuale,Business,Urgente,2,82,109.53,54.76,nuovo_cliente
+CL0228,2026-07-21,Centro,Eventi e Cerimonie,Urgente,50,13,1374.31,27.49,assiduo
+CL0229,2026-07-18,Fuori Provincia,Turistico,Urgente,8,17,572.31,71.54,occasionale
+CL0230,2026-07-23,Zona Aereoportuale,Navetta aeroportuale,Orario Concordato,6,19,290.4,48.4,occasionale
+CL0231,2026-08-13,Fuori Provincia,Business,Orario Concordato,3,71,207.58,69.19,nuovo_cliente
+CL0232,2026-06-16,Centro,Turistico,Orario Concordato,12,27,354.72,29.56,occasionale
+CL0233,2026-09-25,Periferia Nord,Navetta aeroportuale,Urgente,1,113,33.68,33.68,cliente_inattivo
+CL0234,2026-10-05,Periferia Nord,Business,Orario Concordato,12,21,354.38,29.53,occasionale
+CL0235,2026-08-02,Periferia Nord,Business,Urgente,39,14,1312.42,33.65,assiduo
+CL0236,2026-06-29,Fuori Provincia,Business,Urgente,8,23,562.01,70.25,occasionale
+CL0237,2026-07-21,Periferia Sud,Business,Orario Concordato,55,9,2163.39,39.33,assiduo
+CL0238,2026-07-06,Centro,Navetta aeroportuale,Urgente,14,25,498.93,35.64,occasionale
+CL0239,2026-09-01,Zona Aereoportuale,Turistico,Standard,31,10,1381.18,44.55,assiduo
+CL0240,2026-07-27,Isole,Turistico,Urgente,46,5,3970.78,86.32,assiduo
+CL0241,2026-06-14,Isole,Business,Standard,1,113,76.66,76.66,cliente_inattivo
+CL0242,2026-08-08,Periferia Sud,Eventi e Cerimonie,Standard,3,80,111.33,37.11,nuovo_cliente
+CL0243,2026-06-24,Periferia Sud,Business,Standard,7,19,210.74,30.11,occasionale
+CL0244,2026-06-18,Centro,Eventi e Cerimonie,Urgente,14,25,426.44,30.46,occasionale
+CL0245,2026-09-03,Fuori Provincia,Business,Orario Concordato,42,13,2777.46,66.13,assiduo
+CL0246,2026-06-09,Periferia Nord,Business,Standard,8,21,219.44,27.43,occasionale
+CL0247,2026-07-18,Centro,Business,Standard,6,27,143.25,23.88,occasionale
+CL0248,2026-07-13,Periferia Sud,Eventi e Cerimonie,Urgente,1,113,50.25,50.25,cliente_inattivo
+CL0249,2026-09-16,Centro,Navetta aeroportuale,Orario Concordato,30,3,885.9,29.53,assiduo
+CL0250,2026-09-18,Zona Aereoportuale,Turistico,Standard,8,29,375.65,46.96,occasionale
+CL0251,2026-08-24,Zona Aereoportuale,Navetta aeroportuale,Urgente,6,17,362.32,60.39,occasionale
+CL0252,2026-06-21,Zona Aereoportuale,Turistico,Standard,7,26,294.64,42.09,occasionale
+CL0253,2026-08-06,Periferia Sud,Turistico,Standard,1,101,34.4,34.4,cliente_inattivo
+CL0254,2026-08-15,Centro,Business,Orario Concordato,10,26,295.84,29.58,occasionale
+CL0255,2026-07-31,Periferia Sud,Business,Urgente,9,18,407.2,45.24,occasionale
+CL0256,2026-09-05,Periferia Nord,Turistico,Orario Concordato,3,37,87.77,29.26,nuovo_cliente
+CL0257,2026-06-13,Zona Aereoportuale,Turistico,Urgente,41,3,2205.38,53.79,assiduo
+CL0258,2026-09-21,Zona Aereoportuale,Turistico,Standard,57,6,2784.81,48.86,assiduo
+CL0259,2026-09-18,Periferia Nord,Navetta aeroportuale,Standard,1,93,26.87,26.87,cliente_inattivo
+CL0260,2026-10-01,Zona Aereoportuale,Eventi e Cerimonie,Standard,34,9,1482.17,43.59,assiduo
+CL0261,2026-07-31,Centro,Turistico,Standard,8,17,194.39,24.3,occasionale
+CL0262,2026-08-03,Centro,Turistico,Standard,57,7,1326.98,23.28,assiduo
+CL0263,2026-09-22,Centro,Eventi e Cerimonie,Orario Concordato,8,29,231.05,28.88,occasionale
+CL0264,2026-09-08,Zona Aereoportuale,Business,Orario Concordato,52,8,2845.45,54.72,assiduo
+CL0265,2026-07-17,Zona Aereoportuale,Business,Standard,9,27,385.53,42.84,occasionale
+CL0266,2026-07-05,Centro,Navetta aeroportuale,Standard,9,16,216.3,24.03,occasionale
+CL0267,2026-08-07,Fuori Provincia,Eventi e Cerimonie,Orario Concordato,40,8,2728.77,68.22,assiduo
+CL0268,2026-08-03,Centro,Turistico,Standard,8,18,163.35,20.42,occasionale
+CL0269,2026-08-29,Periferia Sud,Turistico,Standard,12,27,349.36,29.11,occasionale
+CL0270,2026-08-27,Zona Aereoportuale,Business,Orario Concordato,9,29,477.51,53.06,occasionale
+CL0271,2026-08-21,Periferia Sud,Turistico,Urgente,1,103,39.1,39.1,cliente_inattivo
+CL0272,2026-06-11,Centro,Navetta aeroportuale,Urgente,6,29,210.03,35.01,occasionale
+CL0273,2026-06-16,Fuori Provincia,Navetta aeroportuale,Standard,14,26,744.61,53.19,occasionale
+CL0274,2026-07-24,Periferia Sud,Navetta aeroportuale,Urgente,41,7,2036.83,49.68,assiduo
+CL0275,2026-09-29,Periferia Nord,Business,Standard,57,10,1536.75,26.96,assiduo
+CL0276,2026-06-09,Periferia Nord,Turistico,Orario Concordato,3,88,97.49,32.5,nuovo_cliente
+CL0277,2026-06-27,Fuori Provincia,Turistico,Urgente,31,5,1834.46,59.18,assiduo
+CL0278,2026-07-26,Centro,Turistico,Urgente,40,5,1247.45,31.19,assiduo
+CL0279,2026-06-26,Periferia Nord,Turistico,Urgente,31,7,986.11,31.81,assiduo
+CL0280,2026-06-20,Centro,Navetta aeroportuale,Urgente,1,91,34.94,34.94,cliente_inattivo
+CL0281,2026-06-29,Periferia Nord,Business,Orario Concordato,14,27,389.8,27.84,occasionale
+CL0282,2026-07-25,Centro,Navetta aeroportuale,Urgente,1,94,32.34,32.34,cliente_inattivo
+CL0283,2026-08-12,Periferia Nord,Navetta aeroportuale,Orario Concordato,6,28,189.2,31.53,occasionale
+CL0284,2026-09-15,Centro,Turistico,Orario Concordato,7,24,193.53,27.65,occasionale
+CL0285,2026-08-17,Fuori Provincia,Turistico,Standard,12,25,707.3,58.94,occasionale
+CL0286,2026-06-16,Zona Aereoportuale,Navetta aeroportuale,Standard,2,50,85.21,42.6,nuovo_cliente
+CL0287,2026-09-09,Isole,Eventi e Cerimonie,Orario Concordato,1,97,72.73,72.73,cliente_inattivo
+CL0288,2026-06-11,Centro,Navetta aeroportuale,Orario Concordato,1,119,27.43,27.43,cliente_inattivo
+CL0289,2026-09-03,Centro,Navetta aeroportuale,Orario Concordato,42,1,1162.63,27.68,assiduo
+CL0290,2026-06-27,Fuori Provincia,Navetta aeroportuale,Urgente,9,22,671.79,74.64,occasionale
+CL0291,2026-09-29,Periferia Nord,Turistico,Urgente,43,1,1585.58,36.87,assiduo
+CL0292,2026-08-18,Isole,Navetta aeroportuale,Urgente,47,1,4074.85,86.7,assiduo
+CL0293,2026-07-22,Isole,Eventi e Cerimonie,Urgente,2,55,183.27,91.64,nuovo_cliente
+CL0294,2026-08-24,Fuori Provincia,Business,Orario Concordato,7,27,372.2,53.17,occasionale
+CL0295,2026-09-30,Periferia Nord,Eventi e Cerimonie,Urgente,1,108,38.51,38.51,cliente_inattivo
+CL0296,2026-07-22,Centro,Turistico,Standard,52,4,1033.96,19.88,assiduo
+CL0297,2026-07-30,Periferia Nord,Business,Standard,50,4,1239.06,24.78,assiduo
+CL0298,2026-09-09,Centro,Business,Orario Concordato,6,17,179.57,29.93,occasionale
+CL0299,2026-08-27,Periferia Sud,Eventi e Cerimonie,Orario Concordato,50,11,2159.94,43.2,assiduo
+CL0300,2026-08-19,Zona Aereoportuale,Business,Standard,3,58,153.71,51.24,nuovo_cliente
+CL0301,2026-09-19,Isole,Turistico,Orario Concordato,35,5,2941.74,84.05,assiduo
+CL0302,2026-08-23,Isole,Business,Standard,1,115,73.49,73.49,cliente_inattivo
+CL0303,2026-09-16,Periferia Sud,Navetta aeroportuale,Orario Concordato,2,39,79.29,39.65,nuovo_cliente
+CL0304,2026-08-05,Centro,Navetta aeroportuale,Urgente,13,24,418.83,32.22,occasionale
+CL0305,2026-09-04,Fuori Provincia,Business,Orario Concordato,11,28,759.84,69.08,occasionale
+CL0306,2026-07-24,Zona Aereoportuale,Business,Urgente,13,16,627.63,48.28,occasionale
+CL0307,2026-08-04,Periferia Sud,Business,Orario Concordato,44,12,1823.0,41.43,assiduo
+CL0308,2026-08-03,Periferia Nord,Navetta aeroportuale,Urgente,39,4,1467.57,37.63,assiduo
+CL0309,2026-08-13,Periferia Sud,Business,Standard,14,23,521.12,37.22,occasionale
+CL0310,2026-08-21,Zona Aereoportuale,Navetta aeroportuale,Urgente,42,14,2186.44,52.06,assiduo
+CL0311,2026-07-03,Periferia Sud,Turistico,Urgente,3,48,,,nuovo_cliente
+CL0312,2026-07-04,Isole,Turistico,Orario Concordato,7,27,533.08,76.15,occasionale
+CL0313,2026-07-05,Isole,Business,Urgente,32,13,2450.97,76.59,assiduo
+CL0314,2026-09-25,Centro,Navetta aeroportuale,Urgente,1,118,36.0,36.0,cliente_inattivo
+CL0315,2026-07-15,Fuori Provincia,Turistico,Orario Concordato,1,94,69.78,69.78,cliente_inattivo
+CL0316,2026-08-22,Zona Aereoportuale,Business,Standard,43,8,1933.98,44.98,assiduo
+CL0317,2026-08-31,Periferia Sud,Business,Orario Concordato,43,13,1495.77,34.79,assiduo
+CL0318,2026-08-15,Centro,Eventi e Cerimonie,Orario Concordato,45,4,1139.6,25.32,assiduo
+CL0319,2026-08-19,Periferia Sud,Turistico,Standard,36,1,1181.57,32.82,assiduo
+CL0320,2026-06-15,Periferia Nord,Business,Orario Concordato,12,28,416.11,34.68,occasionale
+CL0321,2026-08-21,Centro,Turistico,Standard,49,1,1032.23,21.07,assiduo
+CL0322,2026-09-09,Periferia Nord,Business,Urgente,11,22,338.93,30.81,occasionale
+CL0323,2026-10-01,Periferia Nord,Eventi e Cerimonie,Orario Concordato,1,91,29.86,29.86,cliente_inattivo
+CL0324,2026-07-19,Fuori Provincia,Turistico,Orario Concordato,55,3,3454.28,62.81,assiduo
+CL0325,2026-08-10,Isole,Navetta aeroportuale,Orario Concordato,6,26,384.84,64.14,occasionale
+CL0326,2026-08-21,Centro,Turistico,Urgente,6,25,195.8,32.63,occasionale
+CL0327,2026-08-11,Periferia Sud,Turistico,Urgente,14,28,576.36,41.17,occasionale
+CL0328,2026-08-06,Periferia Nord,Business,Orario Concordato,2,88,66.01,33.01,nuovo_cliente
+CL0329,2026-09-22,Centro,Business,Orario Concordato,1,101,28.41,28.41,cliente_inattivo
+CL0330,2026-08-16,Periferia Nord,Turistico,Urgente,30,14,,,assiduo
+CL0331,2026-06-17,Centro,Business,Urgente,1,93,34.65,34.65,cliente_inattivo
+CL0332,2026-08-27,Centro,Navetta aeroportuale,Urgente,1,106,36.68,36.68,cliente_inattivo
+CL0333,2026-08-25,Isole,Turistico,Standard,41,6,2538.72,61.92,assiduo
+CL0334,2026-07-22,Zona Aereoportuale,Turistico,Urgente,9,18,433.96,48.22,occasionale
+CL0335,2026-08-12,Centro,Turistico,Urgente,37,5,1099.69,29.72,assiduo
+CL0336,2026-08-06,Periferia Nord,Business,Urgente,1,108,,,cliente_inattivo
+CL0337,2026-08-26,Periferia Nord,Turistico,Orario Concordato,1,91,32.4,32.4,cliente_inattivo
+CL0338,2026-07-23,Centro,Navetta aeroportuale,Orario Concordato,1,106,29.67,29.67,cliente_inattivo
+CL0339,2026-08-23,Isole,Eventi e Cerimonie,Standard,1,111,72.43,72.43,cliente_inattivo
+CL0340,2026-06-30,Centro,Eventi e Cerimonie,Orario Concordato,8,27,219.03,27.38,occasionale
+CL0341,2026-09-15,Fuori Provincia,Business,Urgente,12,22,705.44,58.79,occasionale
+CL0342,2026-08-26,Periferia Sud,Turistico,Urgente,54,4,2433.58,45.07,assiduo
+CL0343,2026-08-08,Periferia Sud,Business,Standard,10,22,312.78,31.28,occasionale
+CL0344,2026-09-16,Isole,Business,Urgente,3,70,254.65,84.88,nuovo_cliente
+CL0345,2026-07-17,Zona Aereoportuale,Turistico,Standard,37,3,1416.89,38.29,assiduo
+CL0346,2026-07-07,Periferia Sud,Turistico,Standard,1,91,33.7,33.7,cliente_inattivo
+CL0347,2026-09-22,Centro,Eventi e Cerimonie,Standard,6,24,122.93,20.49,occasionale
+CL0348,2026-06-28,Zona Aereoportuale,Turistico,Urgente,13,24,617.63,47.51,occasionale
+CL0349,2026-09-20,Periferia Nord,Business,Urgente,40,12,1644.94,41.12,assiduo
+CL0350,2026-06-23,Isole,Business,Standard,1,117,73.38,73.38,cliente_inattivo
+CL0351,2026-10-02,Periferia Sud,Navetta aeroportuale,Urgente,43,1,2073.51,48.22,assiduo
+CL0352,2026-08-06,Centro,Business,Urgente,56,11,1646.97,29.41,assiduo
+CL0353,2026-07-13,Zona Aereoportuale,Navetta aeroportuale,Orario Concordato,1,103,57.24,57.24,cliente_inattivo
+CL0354,2026-06-15,Zona Aereoportuale,Turistico,Orario Concordato,48,8,2554.12,53.21,assiduo
+CL0355,2026-08-21,Periferia Sud,Navetta aeroportuale,Urgente,38,7,1448.74,38.12,assiduo
+CL0356,2026-09-09,Periferia Nord,Navetta aeroportuale,Standard,12,27,328.19,27.35,occasionale
+CL0357,2026-08-20,Centro,Turistico,Urgente,3,86,97.79,32.6,nuovo_cliente
+CL0358,2026-09-10,Periferia Nord,Turistico,Urgente,2,50,81.88,40.94,nuovo_cliente
+CL0359,2026-08-29,Zona Aereoportuale,Navetta aeroportuale,Urgente,8,28,448.4,56.05,occasionale
+CL0360,2026-08-30,Zona Aereoportuale,Business,Orario Concordato,1,118,57.48,57.48,cliente_inattivo
+CL0361,2026-09-10,Periferia Sud,Turistico,Urgente,3,34,135.87,45.29,nuovo_cliente
+CL0362,2026-08-04,Zona Aereoportuale,Business,Standard,14,27,596.23,42.59,occasionale
+CL0363,2026-06-15,Centro,Business,Standard,12,25,256.09,21.34,occasionale
+CL0364,2026-10-02,Periferia Sud,Business,Orario Concordato,8,24,315.66,39.46,occasionale
+CL0365,2026-08-19,Centro,Navetta aeroportuale,Urgente,46,3,1364.51,29.66,assiduo
+CL0366,2026-06-29,Zona Aereoportuale,Business,Orario Concordato,10,25,504.01,50.4,occasionale
+CL0367,2026-06-18,Isole,Business,Urgente,57,8,5159.98,90.53,assiduo
+CL0368,2026-07-02,Periferia Nord,Turistico,Standard,3,59,75.97,25.32,nuovo_cliente
+CL0369,2026-07-27,Isole,Business,Orario Concordato,2,59,144.81,72.4,nuovo_cliente
+CL0370,2026-09-12,Isole,Turistico,Urgente,38,10,2834.66,74.6,assiduo
+CL0371,2026-08-12,Periferia Sud,Eventi e Cerimonie,Orario Concordato,2,84,,,nuovo_cliente
+CL0372,2026-07-06,Centro,Navetta aeroportuale,Orario Concordato,2,64,53.83,26.92,nuovo_cliente
+CL0373,2026-06-26,Periferia Nord,Turistico,Urgente,47,8,1618.83,34.44,assiduo
+CL0374,2026-09-02,Periferia Nord,Business,Urgente,1,105,40.12,40.12,cliente_inattivo
+CL0375,2026-08-28,Periferia Sud,Business,Urgente,52,1,2012.08,38.69,assiduo
+CL0376,2026-09-16,Centro,Eventi e Cerimonie,Standard,57,6,1403.83,24.63,assiduo
+CL0377,2026-08-20,Isole,Business,Standard,14,21,1026.08,73.29,occasionale
+CL0378,2026-09-16,Centro,Eventi e Cerimonie,Standard,3,40,71.18,23.73,nuovo_cliente
+CL0379,2026-09-19,Periferia Sud,Business,Standard,40,6,1440.47,36.01,assiduo
+CL0380,2026-07-12,Periferia Nord,Turistico,Urgente,3,58,94.81,31.6,nuovo_cliente
+CL0381,2026-09-03,Centro,Turistico,Orario Concordato,34,12,1006.68,29.61,assiduo
+CL0382,2026-08-24,Centro,Business,Standard,9,22,208.98,23.22,occasionale
+CL0383,2026-08-05,Periferia Nord,Business,Standard,3,69,88.19,29.4,nuovo_cliente
+CL0384,2026-06-25,Periferia Sud,Business,Urgente,1,111,40.97,40.97,cliente_inattivo
+CL0385,2026-08-12,Isole,Business,Urgente,9,20,781.58,86.84,occasionale
+CL0386,2026-09-07,Periferia Sud,Navetta aeroportuale,Orario Concordato,43,14,1838.76,42.76,assiduo
+CL0387,2026-10-03,Periferia Nord,Turistico,Standard,8,21,217.76,27.22,occasionale
+CL0388,2026-07-07,Fuori Provincia,Business,Urgente,55,14,4130.98,75.11,assiduo
+CL0389,2026-07-14,Centro,Navetta aeroportuale,Urgente,8,25,268.96,33.62,occasionale
+CL0390,2026-08-09,Isole,Turistico,Orario Concordato,2,53,164.19,82.1,nuovo_cliente
+CL0391,2026-07-26,Fuori Provincia,Turistico,Urgente,13,28,974.04,74.93,occasionale
+CL0392,2026-08-18,Centro,Turistico,Orario Concordato,3,38,74.2,24.73,nuovo_cliente
+CL0393,2026-08-23,Centro,Turistico,Urgente,2,87,60.02,30.01,nuovo_cliente
+CL0394,2026-09-06,Centro,Business,Orario Concordato,13,17,375.58,28.89,occasionale
+CL0395,2026-08-27,Fuori Provincia,Eventi e Cerimonie,Standard,59,11,2990.22,50.68,assiduo
+CL0396,2026-06-24,Periferia Nord,Eventi e Cerimonie,Urgente,38,2,1266.88,33.34,assiduo
+CL0397,2026-10-04,Isole,Turistico,Urgente,43,13,3563.72,82.88,assiduo
+CL0398,2026-09-16,Fuori Provincia,Business,Standard,54,8,3504.23,64.89,assiduo
+CL0399,2026-08-11,Zona Aereoportuale,Turistico,Urgente,14,17,805.56,57.54,occasionale
+CL0400,2026-09-05,Fuori Provincia,Navetta aeroportuale,Urgente,30,3,2217.07,73.9,assiduo
+CL0401,2026-09-20,Zona Aereoportuale,Navetta aeroportuale,Urgente,1,96,46.95,46.95,cliente_inattivo
+CL0402,2026-07-22,Periferia Sud,Turistico,Urgente,6,28,252.62,42.1,occasionale
+CL0403,2026-09-22,Isole,Business,Urgente,33,12,2355.56,71.38,assiduo
+CL0404,2026-08-03,Periferia Sud,Turistico,Urgente,1,91,39.07,39.07,cliente_inattivo
+CL0405,2026-10-03,Centro,Business,Urgente,2,41,65.55,32.78,nuovo_cliente
+CL0406,2026-09-28,Periferia Nord,Business,Urgente,13,23,402.55,30.97,occasionale
+CL0407,2026-08-19,Fuori Provincia,Navetta aeroportuale,Urgente,10,20,595.73,59.57,occasionale
+CL0408,2026-06-28,Zona Aereoportuale,Business,Orario Concordato,12,24,612.49,51.04,occasionale
+CL0409,2026-08-22,Periferia Nord,Business,Standard,9,27,257.71,28.63,occasionale
+CL0410,2026-07-02,Isole,Business,Urgente,50,1,4227.14,84.54,assiduo
+CL0411,2026-07-20,Isole,Turistico,Urgente,14,20,1228.28,87.73,occasionale
+CL0412,2026-10-05,Centro,Turistico,Orario Concordato,8,27,189.89,23.74,occasionale
+CL0413,2026-06-25,Periferia Sud,Business,Urgente,49,14,2334.27,47.64,assiduo
+CL0414,2026-06-12,Fuori Provincia,Business,Orario Concordato,2,53,128.07,64.04,nuovo_cliente
+CL0415,2026-09-29,Centro,Eventi e Cerimonie,Orario Concordato,6,19,174.06,29.01,occasionale
+CL0416,2026-08-05,Fuori Provincia,Business,Orario Concordato,13,16,895.8,68.91,occasionale
+CL0417,2026-06-11,Isole,Navetta aeroportuale,Standard,14,25,987.68,70.55,occasionale
+CL0418,2026-08-08,Fuori Provincia,Business,Orario Concordato,2,41,133.04,66.52,nuovo_cliente
+CL0419,2026-10-03,Isole,Navetta aeroportuale,Standard,14,19,1084.61,77.47,occasionale
+CL0420,2026-07-22,Periferia Sud,Business,Urgente,12,17,535.58,44.63,occasionale
+CL0421,2026-07-16,Periferia Sud,Turistico,Standard,6,23,220.98,36.83,occasionale
+CL0422,2026-09-29,Isole,Turistico,Urgente,35,7,,,assiduo
+CL0423,2026-09-06,Centro,Turistico,Orario Concordato,13,29,381.74,29.36,occasionale
+CL0424,2026-08-07,Zona Aereoportuale,Business,Urgente,7,17,434.39,62.06,occasionale
+CL0425,2026-06-27,Fuori Provincia,Turistico,Urgente,54,13,3674.03,68.04,assiduo
+CL0426,2026-08-02,Zona Aereoportuale,Turistico,Urgente,49,9,2621.67,53.5,assiduo
+CL0427,2026-09-08,Periferia Nord,Business,Urgente,33,13,1304.04,39.52,assiduo
+CL0428,2026-10-02,Centro,Turistico,Urgente,34,14,,,assiduo
+CL0429,2026-08-27,Periferia Sud,Turistico,Urgente,46,4,1787.43,38.86,assiduo
+CL0430,2026-09-04,Zona Aereoportuale,Business,Urgente,44,12,2637.14,59.93,assiduo
+CL0431,2026-07-06,Zona Aereoportuale,Navetta aeroportuale,Urgente,41,11,2319.14,56.56,assiduo
+CL0432,2026-07-31,Zona Aereoportuale,Eventi e Cerimonie,Orario Concordato,1,111,47.62,47.62,cliente_inattivo
+CL0433,2026-08-08,Centro,Business,Orario Concordato,1,116,28.33,28.33,cliente_inattivo
+CL0434,2026-09-20,Fuori Provincia,Turistico,Urgente,9,18,571.01,63.45,occasionale
+CL0435,2026-06-17,Periferia Sud,Business,Urgente,39,4,1885.12,48.34,assiduo
+CL0436,2026-06-22,Centro,Business,Urgente,30,5,1101.84,36.73,assiduo
+CL0437,2026-07-03,Periferia Sud,Business,Urgente,41,2,1684.99,41.1,assiduo
+CL0438,2026-09-06,Periferia Nord,Business,Orario Concordato,3,72,106.79,35.6,nuovo_cliente
+CL0439,2026-09-09,Isole,Business,Urgente,49,7,3576.04,72.98,assiduo
+CL0440,2026-07-13,Periferia Sud,Navetta aeroportuale,Orario Concordato,11,18,386.88,35.17,occasionale
+CL0441,2026-09-23,Periferia Sud,Eventi e Cerimonie,Standard,56,5,1982.29,35.4,assiduo
+CL0442,2026-08-30,Fuori Provincia,Turistico,Urgente,33,13,2241.26,67.92,assiduo
+CL0443,2026-07-10,Centro,Business,Orario Concordato,12,25,353.62,29.47,occasionale
+CL0444,2026-08-13,Periferia Sud,Business,Orario Concordato,2,47,88.9,44.45,nuovo_cliente
+CL0445,2026-07-29,Periferia Nord,Navetta aeroportuale,Urgente,9,22,346.81,38.53,occasionale
+CL0446,2026-07-26,Centro,Business,Urgente,3,86,85.09,28.36,nuovo_cliente
+CL0447,2026-09-12,Periferia Nord,Navetta aeroportuale,Standard,1,91,29.54,29.54,cliente_inattivo
+CL0448,2026-09-01,Isole,Turistico,Standard,12,27,946.65,78.89,occasionale
+CL0449,2026-09-29,Centro,Eventi e Cerimonie,Standard,2,62,37.55,18.77,nuovo_cliente
+CL0450,2026-08-06,Fuori Provincia,Business,Urgente,47,8,2896.39,61.63,assiduo
